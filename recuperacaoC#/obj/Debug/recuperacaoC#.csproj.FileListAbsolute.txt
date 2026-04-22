@@ -1,0 +1,9 @@
+C:\Users\samua\OneDrive\Documentos\SharpDevelop Projects\recuperacaoC#\recuperacaoC#\bin\Debug\recuperacaoC#.exe.config
+C:\Users\samua\OneDrive\Documentos\SharpDevelop Projects\recuperacaoC#\recuperacaoC#\bin\Debug\recuperacaoC#.exe
+C:\Users\samua\OneDrive\Documentos\SharpDevelop Projects\recuperacaoC#\recuperacaoC#\bin\Debug\recuperacaoC#.pdb
+C:\Users\samua\OneDrive\Documentos\SharpDevelop Projects\recuperacaoC#\recuperacaoC#\obj\Debug\recuperacaoC#.csprojResolveAssemblyReference.cache
+C:\Users\samua\OneDrive\Documentos\SharpDevelop Projects\recuperacaoC#\recuperacaoC#\obj\Debug\recuperacaoC_.MainForm.resources
+C:\Users\samua\OneDrive\Documentos\SharpDevelop Projects\recuperacaoC#\recuperacaoC#\obj\Debug\recuperacaoC#.csproj.GenerateResource.Cache
+C:\Users\samua\OneDrive\Documentos\SharpDevelop Projects\recuperacaoC#\recuperacaoC#\obj\Debug\recuperacaoC#.exe
+C:\Users\samua\OneDrive\Documentos\SharpDevelop Projects\recuperacaoC#\recuperacaoC#\obj\Debug\recuperacaoC#.pdb
+C:\Users\samua\OneDrive\Documentos\SharpDevelop Projects\recuperacaoC#\recuperacaoC#\obj\Debug\recuperacaoC_.Form1.resources
